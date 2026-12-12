@@ -1,0 +1,10 @@
+{
+  "frames": 748,
+  "width": 1600,
+  "height": 900,
+  "coarse": 72,
+  "source": "xl-sport.webm, video frames 70-1565, every 2nd frame, resized to 1600x900, WebP q64; frame 0 = video frame 1110",
+  "bytes": {
+    "orig": 34944690
+  }
+}

@@ -1,0 +1,14 @@
+<!doctype html>
+<!-- Render harness for scripts/render-spin.mjs. Not part of the app build: it loads the realtime Three.js
+     scene (./three) so the turntable frames can be rendered once, offline. -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Spin render harness</title>
+    <style>html, body { margin: 0; background: #000; overflow: hidden; } #stage { width: 100vw; height: 100vh; } #stage canvas { display: block; width: 100%; height: 100%; }</style>
+  </head>
+  <body>
+    <div id="stage"></div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

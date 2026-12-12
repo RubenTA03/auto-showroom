@@ -1,0 +1,1 @@
+{"ok":false,"service":"static-demo","note":"No API on static hosting: the app switches to browser storage. The Express server answers /api/health itself before static files."}

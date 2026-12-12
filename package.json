@@ -1,0 +1,25 @@
+{
+  "name": "auto-showroom",
+  "version": "1.0.0",
+  "private": true,
+  "author": "Rubén Tercero",
+  "license": "MIT",
+  "homepage": "https://rubenta03.github.io/portfolio/auto-showroom/",
+  "repository": { "type": "git", "url": "https://github.com/RubenTA03/auto-showroom.git" },
+  "description": "Fictional classic-car dealership: pre-rendered 360° turntable, catalogue, configurator, reservations and delivery tracking (Express + SQLite + React + Leaflet).",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server/src/index.js",
+    "dev:server": "node --watch server/src/index.js",
+    "test": "node --test \"test/*.test.js\"",
+    "build": "npm --prefix client run build",
+    "install:client": "npm --prefix client install"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "express": "^4.21.2"
+  }
+}
